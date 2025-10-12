@@ -6,11 +6,13 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-    body: Column(
-      children: [
-        Text('Home'),
-      ],
-    ),
+      body: Column(
+        children: [
+          Text('Home'),
+          Text('Main'),
+          ElevatedButton(onPressed: () {}, child: Text("Click Here")),
+        ],
+      ),
     );
   }
 }
