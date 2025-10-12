@@ -9,7 +9,7 @@ class HomeScreen extends StatelessWidget {
       body: Column(
         children: [
           Text('Home'),
-          Text('Main'),
+          Text('Nur'),
           ElevatedButton(onPressed: () {}, child: Text("Click Here")),
         ],
       ),
